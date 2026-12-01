@@ -89,7 +89,7 @@
       "play": "doppler",
       "fade": 30,
       "level": 0.8,
-      "ratio": 1.03,
+      "ratio": 1,
       "glide": 20
     },
     {
@@ -289,12 +289,30 @@
     },
     {
       "at": "3:30",
-      "groups": "all",
+      "groups": "A",
+      "stop": "hum",
+      "fade": 25
+    },
+    {
+      "at": "3:30",
+      "groups": "A",
+      "stop": "baby-cry",
+      "fade": 12
+    },
+    {
+      "at": "3:30",
+      "groups": "C",
+      "stop": "baby-cry",
+      "fade": 12
+    },
+    {
+      "at": "3:30",
+      "groups": "BD",
       "stop": "all",
       "fade": 12
     },
     {
-      "at": "3:32",
+      "at": "3:18",
       "groups": "C",
       "play": "hum",
       "ratio": 1.0,
@@ -302,12 +320,12 @@
       "fade": 8
     },
     {
-      "at": "3:36",
+      "at": "3:15",
       "groups": "A",
       "play": "hum-f3",
       "ratio": 1.0,
-      "level": 0.45,
-      "fade": 12
+      "level": 0.405,
+      "fade": 15
     },
     {
       "at": "3:44",
@@ -3404,7 +3422,7 @@
       "groups": "AD",
       "play": "slow-heartbeat",
       "fade": 8,
-      "level": 0.55
+      "level": 0.9
     },
     {
       "at": "7:52",
@@ -3427,13 +3445,14 @@
       "groups": "BC",
       "play": "slow-heartbeat",
       "fade": 6,
-      "level": 0.5
+      "level": 0.9
     },
     {
       "at": "8:42",
       "groups": "AD",
       "stop": "slow-heartbeat",
-      "fade": 6
+      "fade": 6,
+      "level":0.9
     },
     {
       "at": "8:46",
