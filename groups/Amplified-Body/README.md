@@ -25,6 +25,10 @@ A short paragraph for the audience: what the piece is about and what to listen f
 | `audio/C01-S04-snoring-dog.wav` | Snoring dog | All sounds recorded by the group |
 | `audio/C02-S03-Microwave-Beep.wav` | Microwave beep | All sounds recorded by the group |
 | `audio/C10-S05-Breathing.wav` | Breathing | All sounds recorded by the group |
+| `audio/C03-S01-reversing.wav` | Gong | All sounds recorded by the group |
+| `audio/slowerHeartbeat.wav` | Slower Heartbeat | All sounds recorded by the group |
+
+
 
 ## Performance notes
 
