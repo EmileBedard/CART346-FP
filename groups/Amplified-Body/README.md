@@ -27,6 +27,19 @@ A short paragraph for the audience: what the piece is about and what to listen f
 | `audio/C10-S05-Breathing.wav` | Breathing | All sounds recorded by the group |
 | `audio/C03-S01-reversing.wav` | Gong | All sounds recorded by the group |
 | `audio/slowerHeartbeat.wav` | Slower Heartbeat | All sounds recorded by the group |
+| `audio/hum-f3.wav` | Hum, pitched to F3 | All sounds recorded by the group |
+| `audio/hum-a3.wav` | Hum, pitched to A3 | All sounds recorded by the group |
+| `audio/hum-c4.wav` | Hum, pitched to C4 | All sounds recorded by the group |
+| `audio/hum-f4.wav` | Hum, pitched to F4 | All sounds recorded by the group |
+| `audio/hum-f5.wav` | Hum, pitched to F5 | All sounds recorded by the group |
+| `audio/hum-a5.wav` | Hum, pitched to A5 | All sounds recorded by the group |
+| `audio/hum-c6.wav` | Hum, pitched to C6 | All sounds recorded by the group |
+| `audio/hum-f6.wav` | Hum, pitched to F6 | All sounds recorded by the group |
+| `audio/microwave-beep-c5.wav` | Microwave beep, pitched to C5 | All sounds recorded by the group |
+| `audio/microwave-beep-f5.wav` | Microwave beep, pitched to F5 | All sounds recorded by the group |
+| `audio/microwave-beep-a5.wav` | Microwave beep, pitched to A5 | All sounds recorded by the group |
+| `audio/microwave-beep-c6.wav` | Microwave beep, pitched to C6 | All sounds recorded by the group |
+| `audio/organ-bb-minor.wav` | Organs, layered into a B♭ minor chord | All sounds recorded by the group |
 
 
 
