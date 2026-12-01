@@ -1,6 +1,6 @@
 {
   "title": "LIFE.",
-  "group": "#groupnumber",
+  "group": "Amplified Body",
   "theme": "The body, Amplified",
   "members": [
     "Emile Bedard",
@@ -3452,7 +3452,7 @@
       "groups": "AD",
       "stop": "slow-heartbeat",
       "fade": 6,
-      "level":0.9
+      "level": 0.9
     },
     {
       "at": "8:46",
