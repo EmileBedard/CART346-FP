@@ -39,7 +39,7 @@ A short paragraph for the audience: what the piece is about and what to listen f
 | `audio/microwave-beep-f5.wav` | Microwave beep, pitched to F5 | All sounds recorded by the group |
 | `audio/microwave-beep-a5.wav` | Microwave beep, pitched to A5 | All sounds recorded by the group |
 | `audio/microwave-beep-c6.wav` | Microwave beep, pitched to C6 | All sounds recorded by the group |
-| `audio/organ-bb-minor.wav` | Organs, layered into a B♭ minor chord | All sounds recorded by the group |
+| `audio/organ-bb-minor.wav` | Organs, layered into a B♭ minor chord | Synthesized In Maxim SP |
 
 
 
