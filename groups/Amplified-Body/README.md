@@ -6,7 +6,7 @@
 
 ## Program note
 
-A short paragraph for the audience: what the piece is about and what to listen for.
+A short paragraph for the audience: The piece we made represents life within the body. It contains three parts. It starts off at birth, containing many sounds that represent the early stages of life. This transitions into the stage of teenage years and adulthood, full of excitement, challenges, uncertainty, picking back up to an angelic tone, overcoming difficult times. And then near the end of this stage, we feel the fatigue and exhaustion with the repetition. It then transitions into the latter stages of life, with the body decaying, slowing down, shutting down.
 
 ## Sounds
 
