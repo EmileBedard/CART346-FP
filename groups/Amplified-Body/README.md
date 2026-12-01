@@ -8,6 +8,10 @@
 
 The piece we made represents life within the body. It contains three parts. It starts off at birth, containing many sounds that represent the early stages of life. This transitions into the stage of teenage years and adulthood, full of excitement, challenges, uncertainty, picking back up to an angelic tone, overcoming difficult times. And then near the end of this stage, we feel the fatigue and exhaustion with the repetition. It then transitions into the latter stages of life, with the body decaying, slowing down, shutting down.
 
+**LIFE is about the human machine and the sounds we carry throughout our life, from the first cries to the last bone crack**
+
+The sounds used for this piece were all found, synthesized or recorded by the team. For found sounds, **Dabo, Baby Cry and Doppler** were found on Freesound.org. For synthesized samples, most of the sounds were created with Maxim SP and postprocessed in Reaper. for the harmonics and notes based on our recording, FL studio was used.
+
 ## Sounds
 
 | File | Description | Source / credit |
@@ -26,18 +30,18 @@ The piece we made represents life within the body. It contains three parts. It s
 | `audio/C10-S05-Breathing.wav` | Breathing | Synthesized In Maxim SP |
 | `audio/C03-S01-reversing.wav` | Gong | Synthesized In Maxim SP |
 | `audio/slowerHeartbeat.wav` | Slower Heartbeat | Synthesized In Maxim SP |
-| `audio/hum-f3.wav` | Hum, pitched to F3 |
-| `audio/hum-a3.wav` | Hum, pitched to A3 |
-| `audio/hum-c4.wav` | Hum, pitched to C4 |
-| `audio/hum-f4.wav` | Hum, pitched to F4 |
-| `audio/hum-f5.wav` | Hum, pitched to F5 |
-| `audio/hum-a5.wav` | Hum, pitched to A5 |
-| `audio/hum-c6.wav` | Hum, pitched to C6 |
-| `audio/hum-f6.wav` | Hum, pitched to F6 |
-| `audio/microwave-beep-c5.wav` | Microwave beep, pitched to C5 |
-| `audio/microwave-beep-f5.wav` | Microwave beep, pitched to F5 |
-| `audio/microwave-beep-a5.wav` | Microwave beep, pitched to A5 |
-| `audio/microwave-beep-c6.wav` | Microwave beep, pitched to C6 |
+| `audio/hum-f3.wav` | Hum, pitched to F3 with FL Studio|
+| `audio/hum-a3.wav` | Hum, pitched to A3 with FL Studio|
+| `audio/hum-c4.wav` | Hum, pitched to C4 with FL Studio|
+| `audio/hum-f4.wav` | Hum, pitched to F4 with FL Studio|
+| `audio/hum-f5.wav` | Hum, pitched to F5 with FL Studio|
+| `audio/hum-a5.wav` | Hum, pitched to A5 with FL Studio|
+| `audio/hum-c6.wav` | Hum, pitched to C6 with FL Studio|
+| `audio/hum-f6.wav` | Hum, pitched to F6 with FL Studio|
+| `audio/microwave-beep-c5.wav` | Microwave beep, pitched to C5 with FL Studio|
+| `audio/microwave-beep-f5.wav` | Microwave beep, pitched to F5 with FL Studio|
+| `audio/microwave-beep-a5.wav` | Microwave beep, pitched to A5 with FL Studio|
+| `audio/microwave-beep-c6.wav` | Microwave beep, pitched to C6 with FL Studio|
 | `audio/organ-bb-minor.wav` | Organs, layered into a B♭ minor chord |
 
 
